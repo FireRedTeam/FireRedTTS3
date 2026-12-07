@@ -97,6 +97,12 @@ modelscope download --model FireRedTeam/FireRedTTS3 --local_dir pretrained_model
 
 ### Configure Text Frontend
 
+Try the existing multilingual text-cleaning and sentence-splitting examples. The preview uses the built-in fallback, so the optional `wetext` warning is expected.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/FireRedTeam/FireRedTTS3?entrypoint=fireredtts3/utils/text_normalize.py)
+
 #### Language Recognition (Optional)
 FireRedTTS3-Base relies on explicit language tags for best performance. However, if you don't know the exact language of the text, you can download Meta's `FastText` language-id model and let it detect the language automatically.
 
